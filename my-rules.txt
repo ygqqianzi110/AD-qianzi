@@ -152,7 +152,6 @@
 ||de.pandora.xiaomi.com^
 ||adx.ads.heytapmobi.com^
 ||push-ads-cn.heytapmobi.com^
-||obus-cn.dc.heytapmobi.com^
 ||sms.ads.heytapmobi.com^
 ||cl-data.ads.heytapmobi.com^
 ||dc-dragate-cn.heytapmobi.com^
